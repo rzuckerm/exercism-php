@@ -72,6 +72,7 @@ the: 2
 - @kunicmarko20
 - @kytrinyx
 - @petemcfarlane
+- @hazeolation
 
 ### Based on
 
