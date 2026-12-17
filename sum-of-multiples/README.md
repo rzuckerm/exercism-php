@@ -49,6 +49,7 @@ To calculate the energy points earned by the player, we need to find all the uni
 - @arueckauer
 - @kytrinyx
 - @neenjaw
+- @resu-xuniL
 
 ### Based on
 
